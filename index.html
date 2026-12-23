@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Portfolio</title>
+<meta name="claude:search" content="A dark, streaming-service style personal portfolio with an intro animation, project tiles that open details, skills and contact. Developer portfolio template.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro" aria-hidden="true"><b></b></div>
+<div id="bar"></div><div id="glow" aria-hidden="true"></div>
+<nav><a class="logo" href="#home"></a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#learning">Learning</a><a href="#contact">Contact</a></nav>
+<header id="home">
+<div class="intro">
+<h1></h1>
+<p></p>
+<div><a class="btn" href="#projects">▶ View my work</a><a class="btn alt" href="#contact">Contact me</a></div>
+</div>
+<div id="card"><img src="me.jpg" alt="Shubham Bhalerao"><small>AWS Cloud &amp; DevOps</small></div>
+</header>
+<div class="marquee" aria-hidden="true"><div></div></div>
+<section id="about"><h2>About me</h2><p>Computer Science graduate focused on cloud computing, AWS infrastructure, DevOps and Infrastructure as Code. I learn by building: networking, compute, storage, databases and security, managed with Terraform. I am looking for roles as an AWS Cloud Engineer, Cloud Infrastructure Engineer, DevOps Engineer or Linux Administrator.</p></section>
+<section id="projects"><h2>Featured projects</h2><div class="rack"></div></section>
+<section id="skills"><h2>Technical skills</h2><div id="groups"></div></section>
+<section id="experience"><h2>Experience and education</h2><div id="exp"></div></section>
+<section id="learning"><h2>Learning journey</h2><div class="path"></div></section>
+<section id="contact"><h2>Contact</h2><div class="form">
+<input id="fn" placeholder="First name" aria-label="First name">
+<input id="ln" placeholder="Last name" aria-label="Last name">
+<input id="em" type="email" placeholder="Your email" aria-label="Your email">
+<textarea id="msg" rows="5" placeholder="Type your message here" aria-label="Message"></textarea>
+<a class="btn" id="send" href="mailto:shubhambhalerao2515@gmail.com">Send message →</a>
+<small>This opens your email app with the message ready to send.</small>
+</div>
+<div id="links"></div></section>
+
+<script src="app1.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app2.js"></script>
+<div id="ring" aria-hidden="true"></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<script src="app3.js"></script>
+<script src="app4.js"></script>
+<script src="app5.js"></script>
+<script src="app6.js"></script>
+<script src="app7.js"></script>
+<footer><b>Shubham Bhalerao</b><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></footer>
+<script src="app8.js"></script>
+</body>
+</html>
