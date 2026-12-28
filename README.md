@@ -1,58 +1,55 @@
 # Shubh Portfolio Web
 
-A responsive, streaming-service-inspired personal portfolio for **Shubham Madhav Bhalerao**, an aspiring AWS Cloud and DevOps Engineer.
+A modern, responsive personal portfolio for **Shubham Madhav Bhalerao**, showcasing his AWS Cloud and DevOps journey through hands-on projects, skills, experience, and learning milestones.
 
-## About
+## About the project
 
-This portfolio presents my cloud, DevOps, networking, infrastructure, and learning journey. It includes featured AWS projects, technical skills, education and experience, learning milestones, certificates, and contact information.
+This portfolio is built as a cinematic, streaming-service-inspired website. It combines a bold visual style with practical information about Shubham's cloud engineering goals, technical skills, and real-world AWS and Terraform implementations.
 
-## Live sections
+Visitors can explore:
 
-- **About** - Background and target cloud engineering roles
-- **Featured projects** - AWS and Terraform implementations
-- **Technical skills** - Cloud, networking, Linux, containers, and CI/CD
-- **Experience and education** - Training, internship, degree, and certifications
-- **Learning journey** - My hands-on infrastructure learning path
-- **Contact** - Email, GitHub, LinkedIn, and location
+- Personal introduction and career goals
+- AWS and Terraform projects
+- Cloud, networking, Linux, container, and CI/CD skills
+- Education, training, internship, and certificates
+- A hands-on learning roadmap
+- Email, GitHub, LinkedIn, and location links
 
 ## Featured projects
 
-- VPC Peering Across Regions
-- VPC and Networking with Terraform Modules
-- EC2 with Reusable Modules
-- EC2 Start/Stop Scheduler
-- Security Groups with Modules
-- RDS PostgreSQL with KMS Encryption
-- AWS VPC Endpoints
-- S3 Static Website Hosting
+| Project | Focus | Status |
+|---|---|---|
+| VPC Peering Across Regions | Cross-region private networking | Implemented |
+| VPC and Networking with Modules | Reusable AWS network environments | Implemented |
+| EC2 with Reusable Modules | Modular compute provisioning | Planned learning project |
+| EC2 Start/Stop Scheduler | Automated EC2 cost control | Implemented |
+| Security Groups with Modules | Repeatable network access rules | Implemented |
+| RDS PostgreSQL with KMS | Encrypted PostgreSQL database | Implemented |
+| AWS VPC Endpoints | Private access to AWS services | Implemented |
+| S3 Static Website Hosting | Serverless static hosting | HTTPS setup in progress |
 
-The project cards link to the corresponding implementations in the [AWS with Terraform repository](https://github.com/shubhambhalerao2515-droid/aws-with-terraform).
+Project cards link to the corresponding implementations in the [AWS with Terraform repository](https://github.com/shubhambhalerao2515-droid/aws-with-terraform).
 
-## Technical skills
+## Technologies used
 
-- **AWS:** EC2, VPC, S3, IAM, RDS, ALB, CloudFront, ACM, and KMS
-- **Infrastructure as Code:** Terraform providers, variables, outputs, modules, data sources, remote state, S3 backend, environments, workspaces, and provisioners
-- **Networking:** TCP/IP, DNS, CIDR, subnets, route tables, internet and NAT gateways, security groups, VPC peering, and VPC endpoints
-- **Linux:** Ubuntu and Amazon Linux
-- **Containers:** Docker, Docker Hub, Docker Compose
-- **CI/CD:** GitHub Actions and workflow automation
+- **Frontend:** HTML5, CSS3, and JavaScript
+- **Animations:** GSAP and ScrollTrigger
+- **Typography:** Google Fonts
+- **Cloud:** EC2, VPC, S3, IAM, RDS, ALB, CloudFront, ACM, and KMS
+- **Infrastructure as Code:** Terraform
+- **Networking:** TCP/IP, DNS, CIDR, subnets, route tables, gateways, security groups, peering, and endpoints
+- **Operating systems:** Ubuntu and Amazon Linux
+- **Containers:** Docker, Docker Hub, and Docker Compose
+- **Automation:** GitHub Actions and CI/CD workflows
 - **Version control:** Git and GitHub
 - **Programming:** Python and C
-
-## Technology stack
-
-- HTML5
-- CSS3
-- JavaScript
-- GSAP and ScrollTrigger
-- Google Fonts
 
 ## Project structure
 
 ```text
 .
-├── index.html       # Portfolio page structure
-├── style.css        # Layout, themes, and responsive styling
+├── index.html       # Page structure and portfolio sections
+├── style.css        # Visual design, layout, and responsive styles
 ├── app1.js          # Portfolio content and primary dynamic rendering
 ├── app2.js          # Animation and interaction support
 ├── app3.js          # Additional page behavior
@@ -61,7 +58,7 @@ The project cards link to the corresponding implementations in the [AWS with Ter
 ├── app6.js          # Additional page behavior
 ├── app7.js          # Additional page behavior
 ├── app8.js          # Final page behavior
-└── me.jpg           # Portfolio profile image
+└── me.jpg           # Profile image
 ```
 
 ## Run locally
@@ -83,19 +80,23 @@ No build tools or package installation are required.
 
 3. Open `http://localhost:8000` in your browser.
 
-You can also open `index.html` directly, although a local server is recommended.
+You can also open `index.html` directly, but the local server is recommended for the most consistent behavior.
 
-## Customize
+## Customize the portfolio
 
-Most portfolio data is maintained in `app1.js`:
+Most portfolio content is managed in `app1.js`:
 
-- Name and introductory copy
-- Featured projects and repository links
+- Name and introduction
+- Projects, descriptions, technologies, and links
 - Skills and learning notes
-- Experience and education
-- Contact links
+- Education and experience
+- Contact and social links
 
-Update `me.jpg` to replace the profile image and `style.css` to adjust the visual design.
+To personalize the site:
+
+1. Replace `me.jpg` with your own profile image.
+2. Edit the `me` object in `app1.js`.
+3. Adjust colors, layout, and animations in `style.css`.
 
 ## Contact
 
